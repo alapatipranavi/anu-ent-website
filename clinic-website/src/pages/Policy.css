@@ -1,0 +1,27 @@
+.policy {
+  padding: 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.policy h1 {
+  color: var(--primary);
+  margin-bottom: 30px;
+}
+
+.policy h3 {
+  margin-top: 25px;
+  color: var(--primary);
+}
+
+.policy p {
+  margin-top: 10px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.last-updated {
+  margin-top: 40px;
+  font-size: 13px;
+  color: gray;
+}

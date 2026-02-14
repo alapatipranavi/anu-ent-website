@@ -1,0 +1,27 @@
+:root {
+--primary: #8B5CF6;
+  --accent: #F59E0B;       /* Warm golden accent */
+  --background: #F8FAFC;   /* Light clean background */
+  --text-dark: #1F2937;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text-dark);
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
